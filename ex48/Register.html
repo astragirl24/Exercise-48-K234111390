@@ -1,0 +1,134 @@
+<html>
+    <head>
+        <title> Exercise 48 - Do Thi Diem Huong - K234111390 </title>
+        <style>
+            body{
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #99CCFF;
+            }
+            .container{
+                width: 600px;
+                margin: auto;
+                background-color: #99CCFF;
+                padding: 20px;
+            }
+            .header{
+                text-align: center;
+                margin-bottom: 20px;
+            }
+            .header h1{
+                background-color: #99CCFF;
+                padding: 10px;
+                display: inline-block;
+                border: 1px solid black;
+            }
+            label{
+                display: inline-block;
+                width: 100px;
+                margin-bottom: 5px;
+            }
+            input[type="text"], select, textarea{
+                width: 200px;
+                padding: 5px;
+                margin-bottom: 10px;
+            }
+            textarea {
+                width: 400px;
+                height: 80px;
+            }
+            .form-row{
+                margin-bottom: 10px;
+            }
+            .buttons{
+                text-align: center;
+                margin-top: 20px;
+            }
+            .buttons inout{
+                padding: 5px 15px;
+                margin: 5px;
+            }
+        </style>
+    </head>
+    <body>
+    <div class="container">
+        <div class="header">
+            <img src="images/Jackson.gif">
+            <h2>Registration Form</h2>
+        </div>
+        <p>Register your Jackson Electronics product here</p>
+        <form>
+            <div class="form-row">
+                <label>First Name:</label>
+                <input type="text" name="firstname">
+                <label>Last Name:</label>
+                <input type="text" name="lastname">
+            </div>
+            <div class="form-row">
+                <label>Address #1:</label>
+                <input type="text" name="address1">
+            </div>
+            <div class="form-row">
+                <label>Address #2:</label>
+                <input type="text" name="address2">
+            </div>
+            <div class="form-row">
+                <label>City:</label>
+                <input type="text" name="city">
+                <label>State:</label>
+                <input type="text" name="state" size="5">
+                <label>Zip:</label>
+                <input type="text" name="zip" size="7">
+            </div>
+            <div class="form-row">
+                <label>Country:</label>
+                <input type="text" name="country" value="United States">
+            </div>
+            <hr>
+            <div class="form-row">
+                <label>Product:</label>
+                <select name="product">
+                    <option>ScanMaster</option>
+                    <option>Printer</option>
+                    <option>Monitor</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label>Date Purchased:</label>
+                <input type="text" name="date">
+            </div>
+<div class="form-row">
+                <label>Serial #:</label>
+                <input type="text" name="serial">
+            </div>
+            <div class="form-row">
+                <label>Used for:</label><br>
+                <input type="radio" name="usedfor" value="home"> Home
+                <input type="radio" name="usedfor" value="business"> Business
+                <input type="radio" name="usedfor" value="government"> Government
+                <input type="radio" name="usedfor" value="education"> Educational Institution
+                <input type="radio" name="usedfor" value="other"> Other
+            </div>
+            <div class="form-row">
+                <label>System:</label><br>
+                <input type="checkbox" name="system" value="windows"> Windows
+                <input type="checkbox" name="system" value="macintosh"> Macintosh
+                <input type="checkbox" name="system" value="unix"> UNIX
+                <input type="checkbox" name="system" value="other"> Other
+            </div>
+            <div class="form-row">
+                <label>Comments?:</label><br>
+                <textarea name="comments"></textarea>
+            </div>
+            <div class="buttons">
+                <input type="submit" value="Click to register">
+                <input type="reset" value="Click to cancel">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
